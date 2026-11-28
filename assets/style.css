@@ -17,3 +17,25 @@
     max-width: 220px;
   }
 }
+
+
+.zenodo-link {
+  display: inline-block !important;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #1d4ed8;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 6px;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative;
+  z-index: 10;
+}
+
+.zenodo-link:hover {
+  background: #1e40af;
+  color: #ffffff !important;
+}
