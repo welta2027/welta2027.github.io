@@ -108,3 +108,189 @@
     font-size: 30px;
   }
 }
+
+.certificate-preview {
+    width: 100%;
+    background: #ffffff;
+    padding: 12px;
+    border: 1px solid rgba(185, 151, 80, 0.45);
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(16, 27, 53, 0.09);
+    box-sizing: border-box;
+}
+
+.certificate-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 297 / 210;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.certificate-caption {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #7b8494;
+}
+
+
+/* =========================================================
+   WELTA 2027 - CERTIFICATE SECTION
+========================================================= */
+
+.certificate-section {
+  position: relative;
+}
+
+.certificate-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 55px;
+  align-items: center;
+  margin-top: 45px;
+}
+
+.certificate-preview {
+  background: #fff;
+  padding: 15px;
+  border: 1px solid rgba(185, 151, 80, 0.45);
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(16, 27, 53, 0.09);
+}
+
+.certificate-preview a {
+  display: block;
+}
+
+.certificate-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 297 / 210;
+  object-fit: contain;
+  background: #fff;
+}
+
+.certificate-caption {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+  font-size: 12px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #7b8494;
+}
+
+.certificate-info {
+  padding: 10px 0;
+}
+
+.certificate-label {
+  color: #b99750;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.certificate-info h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(27px, 3vw, 39px);
+  line-height: 1.2;
+  color: #101b35;
+  margin: 0 0 20px;
+}
+
+.certificate-info > p {
+  color: #667085;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.certificate-details {
+  margin: 28px 0;
+  border-top: 1px solid #e7e9ee;
+}
+
+.certificate-details > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e7e9ee;
+}
+
+.certificate-details span {
+  color: #8a93a3;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.certificate-details strong {
+  color: #101b35;
+  font-size: 13px;
+  text-align: right;
+}
+
+.certificate-info .button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.certificate-note {
+  font-size: 12px !important;
+  color: #8790a0 !important;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+
+  .certificate-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .certificate-info {
+    padding: 0;
+  }
+
+  .certificate-preview {
+    padding: 9px;
+  }
+
+  .certificate-details > div {
+    align-items: flex-start;
+  }
+
+}
+
+
+
+/* Reduce excess space around certificate section */
+.certificate-section {
+    padding-top: 55px !important;
+    padding-bottom: 45px !important;
+    margin-bottom: 0 !important;
+}
+
+.certificate-layout {
+    margin-top: 25px !important;
+    margin-bottom: 0 !important;
+}
+
+/* Reduce space before Important Dates */
+.dates-section {
+    padding-top: 45px !important;
+    margin-top: 0 !important;
+}
